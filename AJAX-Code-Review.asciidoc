@@ -1,0 +1,3 @@
+Welcome to the artsunixlabs wiki!
+
+I will present my website entirely in AJAX.
